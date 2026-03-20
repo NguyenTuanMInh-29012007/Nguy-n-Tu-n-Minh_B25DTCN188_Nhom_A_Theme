@@ -1,0 +1,49 @@
+.container {
+    padding: 40px;
+    border: 2px solid black;
+    max-width: 800px;  
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.img {
+    width: 100%;
+}
+
+.body{
+    background-color: rgb(239, 234, 243);
+    border-radius: 10px;
+    color: black;
+    transition: 0.4s;
+}
+
+body.dark {
+    background-color: black;
+    color: rgb(209, 205, 205);
+}
+
+body.dark .list-item{
+    background-color: #1e1e1e;
+    color: rgb(231, 227, 227);
+}
+
+body.dark .body{
+    background-color: #2a2a2a;
+    border-radius: 10px;
+}
+
+.list-item {
+    padding: 40px;
+}
+
+#toggle {
+    font-size: 30px;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+}
